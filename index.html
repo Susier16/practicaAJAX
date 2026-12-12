@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buscador de personas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="barra-superior">
+    <h1>Buscador de personas</h1>
+  </header>
+
+  <main class="contenedor">
+    <form id="formBusqueda" class="barra-filtros">
+      <div class="campo">
+        <label for="cantidad">Cantidad</label>
+        <input type="number" id="cantidad" class="input-cantidad" value="6" min="1" max="12">
+      </div>
+
+      <div class="campo">
+        <label for="sexo">Sexo</label>
+        <select id="sexo">
+          <option value="">Todos</option>
+          <option value="male">Hombre</option>
+          <option value="female">Mujer</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="nacionalidad">Nacionalidad</label>
+        <select id="nacionalidad">
+          <option value="es" selected>España</option>
+          <option value="fr">Francia</option>
+          <option value="gb">Reino Unido</option>
+          <option value="us">Estados Unidos</option>
+          <option value="de">Alemania</option>
+        </select>
+      </div>
+
+      <button type="submit" id="btnBuscar">Buscar contactos</button>
+    </form>
+
+    <p id="mensajeEstado"></p>
+
+    <section id="listaPersonas" class="grid-personas"></section>
+
+    <section class="agenda-seccion">
+      <h2>Mi agenda</h2>
+      <ul id="listaAgenda"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
